@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: clipforge
+    runtime: docker
+    plan: starter
+    healthCheckPath: /
+    disk:
+      name: clipforge-data
+      mountPath: /app/data
+      sizeGB: 10
